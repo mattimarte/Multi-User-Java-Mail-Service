@@ -1,0 +1,10 @@
+890123;matti@unimail.com;follof@unimail.com, feli@unimail.com;Ritardo nella consegna;"Ciao a tutti, purtroppo ho avuto un imprevisto e il progetto non sarà pronto per domani. Posso chiedervi di posticipare la scadenza di 2 giorni?";12/01/25 13:30
+789012;matti@unimail.com;matte@unimail.com;Conferma incontro;"Ciao Matte, volevo confermare il nostro incontro per venerdì pomeriggio. Ci vediamo alle 15? Fammi sapere!";12/01/25 08:45
+678901;follof@unimail.com;matte@unimail.com, matti@unimail.com;Riunione di domani;"Ciao, volevo solo confermare la riunione per domani alle 10.00. Ci vediamo online?";11/01/25 18:00
+567890;follof@unimail.com;feli@unimail.com;Domanda sul progetto;"Ciao Feli, ho un dubbio sulla documentazione del progetto che mi hai inviato. Potresti spiegarmi meglio la parte relativa al budget?";11/01/25 11:15
+456789;feli@unimail.com;matte@unimail.com;Feedback su riunione;"Ciao Matte, volevo darti un feedback sulla riunione di ieri. Penso che abbiamo fatto ottimi progressi, ma ci sono ancora alcune cose da rivedere. Ne parliamo presto?";10/01/25 16:00
+345678;feli@unimail.com;matte@unimail.com, follof@unimail.com;Nuovo aggiornamento;"Ciao! Ho ricevuto l'aggiornamento del progetto e vorrei discuterne con voi domani. Che orario vi potrebbe andare bene?";10/01/25 14:00
+234567;matte@unimail.com;matti@unimail.com;Domanda urgente;"Ciao Matti, mi servirebbe una risposta veloce riguardo la documentazione che ti ho inviato. Fammi sapere quando puoi!";10/01/25 12:30
+123456;matte@unimail.com;feli@unimail.com, follof@unimail.com;Proposta di collaborazione;"Ciao ragazzi, vorrei discutere con voi una possibile collaborazione per il nuovo progetto. Che ne pensate? A presto!";10/01/25 09:45
+771387;matte@unimail.com;matti@unimail.com, feli@unimail.com;Prova;"Ciao";13/01/2025 12:09
+637783;feli@unimail.com;matti@unimail.com;[RE:] Prova;"Ciao di nuovo";13/01/2025 12:09

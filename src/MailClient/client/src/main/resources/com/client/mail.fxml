@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.control.Label?>
+
+<HBox xmlns:fx="http:/javafx.com/fxml" spacing="10" style="-fx-padding: 10; -fx-border-color: lightgray; -fx-border-width: 0 0 1 0;">
+    <VBox spacing="5" HBox.hgrow="ALWAYS">
+        <!-- Oggetto della Mail -->
+        <Text text="Subject" style="-fx-font-size: 16; -fx-font-weight: bold;" fx:id="subjectText" />
+
+        <!-- Mittente della Mail-->
+        <Text text="Sender" style="-fx-font-size: 12; -fx-font-style: italic;" fx:id="senderText" />
+
+        <!-- Destinatari della Mail -->
+        <Text text="To" style="-fx-font-size: 12;" fx:id="receiversText" />
+
+        <!-- Testo della Mail -->
+        <Text text="Testo" wrappingWidth="400" fx:id="bodyText" />
+    </VBox>
+    <!-- Data -->
+    <Label text="Data" fx:id="dateLabel" style="-fx-font-size: 12;" alignment="TOP_RIGHT" />
+</HBox>

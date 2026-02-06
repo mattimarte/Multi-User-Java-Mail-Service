@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Text?>
+<AnchorPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="com.client.Controller.MailViewController">
+    <VBox alignment="CENTER" spacing="20" style="-fx-background-color: white;">
+        <HBox alignment="CENTER" spacing="10">
+            <Button text=":-" fx:id="backwardArrow" />
+            <!-- <Text fx:id="numberOfMail" /> Da utilizzare -->
+            <Text text="2 of 270" />
+            <Button text="-:" fx:id="forwardArrow" />
+        </HBox>
+        <HBox spacing="20">
+            <Text text="From: " style="-fx-font-size: 18"/>
+            <!-- <Text fx:id="mailSender" /> -->
+            <Text text="mail@example.com" style="-fx-font-size: 15;"/>
+            <Button fx:id="replyButton" text="Reply" style="-fx-font-size: 12;"/>
+            <Button fx:id="replyAllButton" text="Reply All" style="-fx-font-size: 12;"/>
+            <Button fx:id="forwardButton" text="Forward" style="-fx-font-size: 12;"/>
+            <Button fx:id="deleteButton" text="Delete" style="-fx-font-size: 12;"/>
+        </HBox>
+        <ScrollPane fitToWidth="true" prefWidth="800" prefHeight="400">
+            <VBox prefWidth="800">
+                <!-- Sostituire con Text vuoti -->
+                <Text fx:id="subject" style="-fx-font-size: 20; -fx-font-weight: bold;" />
+                <Text fx:id="body" style="-fx-font-size: 14; -fx-pref-width: 100;" wrappingWidth="500" />
+            </VBox>
+        </ScrollPane>
+    </VBox>
+</AnchorPane>

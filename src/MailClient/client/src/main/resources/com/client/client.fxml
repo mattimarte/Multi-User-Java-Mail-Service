@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.client.Controller.ClientController">
+    <HBox AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+        <!-- Barra laterale -->
+        <VBox alignment="TOP_CENTER" maxWidth="300" prefWidth="200" spacing="10" style="-fx-background-color: #F5F5F5;" VBox.vgrow="NEVER">
+            <!-- User -->
+            <VBox alignment="CENTER" VBox.vgrow="NEVER">
+
+                <Label fx:id="user" style="-fx-font-size: 14" translateY="5" />
+            </VBox>
+
+
+
+            <!-- Bottone New Mail -->
+            <Button maxWidth="250" minHeight="0.0" onAction="#onNewMailAction" prefHeight="27.0" prefWidth="199.0" style="-fx-background-color: #0066CC; -fx-text-fill: white; -fx-background-radius: 5;" text="+ New Message">
+            <VBox.margin>
+               <Insets left="5.0" right="5.0" />
+            </VBox.margin></Button>
+
+
+
+            <VBox alignment="CENTER" spacing="10" VBox.vgrow="NEVER">
+                <Button defaultButton="true" maxWidth="250" style="-fx-background-color: white" text="Inbox">
+               <VBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </VBox.margin></Button> <!-- Il colore dei bottoni deve cambiare in base alla selezione -->
+                <Button maxWidth="250" text="Drafts">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <VBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </VBox.margin></Button>
+                <Button maxWidth="250" text="Sent">
+               <VBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </VBox.margin></Button>
+                <Button maxWidth="250" text="Spam">
+               <VBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </VBox.margin></Button>
+                <Button maxWidth="250" text="Trash">
+               <VBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </VBox.margin></Button>
+            </VBox>
+        </VBox>
+
+        <!-- Parte Centrale -->
+        <VBox>
+            <HBox spacing="20">
+                <Text style="-fx-font-size: 30; -fx-pref-width: bold; -fx-alignment: center" text="Inbox" translateX="15" />
+            <Pane fx:id="notificationPane" prefHeight="0.0" prefWidth="37.0">
+               <children>
+                      <Circle fill="#d31515" layoutX="9.0" layoutY="22.0" radius="9.0" stroke="#d31515" strokeType="INSIDE" />
+                  <Text fx:id="notificationCounter" fill="WHITE" layoutX="6.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="1" wrappingWidth="20.0" />
+               </children>
+            </Pane>
+                <Label fx:id="serverStatus">
+               <HBox.margin>
+                  <Insets left="400.0" top="10.0" />
+               </HBox.margin></Label>
+            </HBox>
+            <ListView fx:id="mailListView" layoutX="14.0" layoutY="14.0" prefHeight="400.0" prefWidth="600.0" />
+        </VBox>
+
+        <!-- Dettaglio Email -->
+        <VBox fx:id="mailDetails" spacing="10" style="-fx-background-color: #FAFAFA; -fx-padding: 10;" HBox.hgrow="ALWAYS">
+            <Label fx:id="id" visible="false" />
+            <Label fx:id="subjectLabel" prefHeight="18.0" prefWidth="551.0" style="-fx-font-size: 20; -fx-font-weight: bold;">
+            <font>
+               <Font name="System Bold" size="20.0" />
+            </font></Label>
+            <Label fx:id="senderLabel" style="-fx-font-size: 13;" text="From: " />
+            <Label fx:id="receiversLabel" style="-fx-font-size: 13;" text="To: " />
+            <TextArea fx:id="mailContentArea" editable="false" prefHeight="200" style="-fx-border-color: #F5F5F5; -fx-background-color: #F5F5F5;" wrapText="true">
+            <font>
+               <Font size="15.0" />
+            </font></TextArea>
+            <HBox alignment="CENTER" spacing="15.0">
+                <Button fx:id="replyButton" onMouseClicked="#handleReplyButton" prefHeight="26.0" prefWidth="100.0" style="-fx-background-color: #0066CC; -fx-text-fill: white; -fx-background-radius: 5;" text="Reply" />
+                <Button fx:id="replyAllButton" onMouseClicked="#handleReplyAllButton" prefHeight="26.0" prefWidth="100.0" style="-fx-background-color: #0066CC; -fx-text-fill: white; -fx-background-radius: 5;" text="Reply All" />
+                <Button fx:id="forwardButton" onMouseClicked="#handleForwardButton" prefHeight="26.0" prefWidth="100.0" style="-fx-background-color: #0066CC; -fx-text-fill: white; -fx-background-radius: 5;" text="Forward" />
+                <Button fx:id="deleteButton" onMouseClicked="#handleDeleteButton" prefHeight="26.0" prefWidth="100.0" style="-fx-background-color: #0066CC; -fx-text-fill: white; -fx-background-radius: 5;" text="Delete" />
+            </HBox>
+        </VBox>
+
+    </HBox>
+</AnchorPane>

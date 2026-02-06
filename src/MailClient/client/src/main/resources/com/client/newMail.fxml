@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane maxHeight="617.0" maxWidth="783.0" minHeight="617.0" minWidth="783.0" prefHeight="617.0" prefWidth="783.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.client.Controller.NewMailController">
+
+    <!-- Layer 1: Contenuto principale -->
+    <AnchorPane>
+        <VBox layoutX="6.0" onKeyPressed="#keyPressed" prefHeight="182.0" prefWidth="774.0" spacing="10">
+            <!-- Campo To -->
+            <HBox alignment="CENTER_LEFT" style="-fx-border-width: 1px; -fx-border-radius: 12">
+                <Text style="-fx-border-width: 1px; -fx-border-radius: 12; -fx-font-size: 18px;" text="To:  " textOrigin="CENTER" wrappingWidth="70.2626953125">
+                    <HBox.margin>
+                        <Insets left="15.0" />
+                    </HBox.margin></Text>
+                <TextField fx:id="toTextField" prefHeight="27.0" prefWidth="651.0" style="-fx-border-width: 1px; -fx-border-radius: 12; -fx-font-size: 14px;">
+                    <HBox.margin>
+                        <Insets />
+                    </HBox.margin>
+                </TextField>
+                <VBox.margin>
+                    <Insets top="50.0" />
+                </VBox.margin>
+            </HBox>
+
+            <!-- Etichetta errore -->
+            <Label fx:id="wrongEmailAddress" prefHeight="6.0" prefWidth="664.0">
+                <VBox.margin>
+                    <Insets left="60.0" />
+                </VBox.margin>
+            </Label>
+
+            <!-- Campo Subject -->
+            <HBox alignment="CENTER_LEFT" prefHeight="39.0" prefWidth="774.0" style="-fx-border-width: 1px; -fx-border-radius: 12">
+                <Text style="-fx-font-size: 18px;" text="Subject: " textOrigin="CENTER" wrappingWidth="70.0390625">
+                    <HBox.margin>
+                        <Insets left="15.0" />
+                    </HBox.margin></Text>
+                <TextField fx:id="subjectTextField" prefHeight="27.0" prefWidth="658.0" style="-fx-border-width: 1px; -fx-border-radius: 12; -fx-font-size: 14px;">
+                    <HBox.margin>
+                        <Insets right="20.0" />
+                    </HBox.margin>
+                </TextField>
+                <VBox.margin>
+                    <Insets />
+                </VBox.margin>
+            </HBox>
+        </VBox>
+
+        <!-- Campo Body -->
+        <Text layoutX="20.0" layoutY="205.0" style="-fx-font-size: 18px;" text="Body:" textOrigin="CENTER" AnchorPane.leftAnchor="20.0" AnchorPane.topAnchor="194.400390625" />
+
+        <!-- Pulsante Submit -->
+        <Button fx:id="newMailButton" layoutX="308.0" layoutY="554.0" onAction="#onNewMailClick" prefHeight="43.0" prefWidth="170.0" style="-fx-background-color: #659BDF; -fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;" text="Submit" />
+
+        <!-- Campo Body -->
+        <TextArea fx:id="bodyTextArea" layoutX="4.0" layoutY="225.0" prefHeight="316.0" prefWidth="774.0" style="-fx-border-width: 1px; -fx-border-radius: 12; -fx-font-size: 14px;" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="24.0" />
+    </AnchorPane>
+</StackPane>
